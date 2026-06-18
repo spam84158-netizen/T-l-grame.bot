@@ -1,0 +1,14 @@
+# Bot Telegram Premium – Dépendances Python
+# Installez avec : pip install -r requirements.txt
+
+# Framework bot
+aiogram==3.13.0
+
+# Variables d'environnement
+python-dotenv==1.0.1
+
+# MySQL (optionnel – uniquement si DB_TYPE=mysql)
+# mysql-connector-python==8.3.0
+
+# Utilitaires
+aiofiles==23.2.1
